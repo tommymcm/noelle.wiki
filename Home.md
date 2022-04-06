@@ -2,8 +2,6 @@
 
 
 ## Table of Contents
-__TOC__
-
 - [Description](#description)
 - [Version](#version)
 - [Prerequisites](#prerequisites)
