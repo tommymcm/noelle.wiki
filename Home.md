@@ -4,13 +4,6 @@
 ## Table of Contents
 - [Description](#description)
 - [Version](#version)
-- [Prerequisites](#prerequisites)
-- [Building NOELLE](#building-noelle)
-- [Testing NOELLE](#testing-noelle)
-- [Repository structure](#repository-structure)
-- [Examples of using NOELLE](#examples-of-using-noelle)
-- [Contributions](#contributions)
-- [License](#license)
 
 
 ## Description
