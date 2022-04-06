@@ -4,4 +4,5 @@
 
 ## Building
 Run `make`
+
 If you have an existing build, run `make clean ; make uninstall`
