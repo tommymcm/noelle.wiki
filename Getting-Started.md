@@ -24,7 +24,7 @@ Prior to running NOELLE on an LLVM bitcode, the program must be normalized. If t
 ```
 noelle-norm in.bc -o out.bc
 ```
-
+or
 ```
 noelle-simplification in.bc -o out.bc
 ```
