@@ -20,6 +20,15 @@ To run NOELLE on a given LLVM bitcode, replace `opt` with `noelle-load`. `noelle
 noelle-load -load Pass.so -Pass in.bc -o out.bc
 ```
 
+Prior to running NOELLE on an LLVM bitcode, the program must be normalized. If the program is not normalized then the correctness of NOELLE's abstractions cannot be guaranteed.
+```
+noelle-norm in.bc -o out.bc
+```
+
+```
+noelle-simplification in.bc -o out.bc
+```
+
 ## Using NOELLE
 To add NOELLE to your LLVM pass you need to modify the `runOnModule` and `getAnalysisUsage` functions of your pass.
 ```
