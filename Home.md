@@ -1,5 +1,7 @@
 # <u>N</u>OELLE <u>O</u>ffers <u>E</u>mpowering <u>LL</u>VM <u>E</u>xtensions
 
+## Disclaimer
+This wiki is a living document that is still under construction. If you would like to join the documentation initiative for NOELLE, contact [Tommy McMichen](https://github.com/tommymcm)
 
 ## Table of Contents
 - [Description](#description)
