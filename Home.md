@@ -1,7 +1,7 @@
 # <u>N</u>OELLE <u>O</u>ffers <u>E</u>mpowering <u>LL</u>VM <u>E</u>xtensions
 
 ## Disclaimer
-This wiki is a living document that is still under construction. If you would like to join the documentation initiative for NOELLE, contact [Tommy McMichen](https://github.com/tommymcm)
+This wiki is a living document that is still under construction. If you find any issues with this wiki please open a new issue with the `wiki` label. If you would like to join the documentation initiative for NOELLE, contact [Tommy McMichen](https://github.com/tommymcm).
 
 ## Table of Contents
 - [Description](#description)
@@ -31,7 +31,8 @@ In addition to this wiki, you can find:
   (Projects that students do in this class are built upon NOELLE)
 
 Most of the internal code is documented by the comments within the code. You can fall back to them whenever the wiki does not provide the information.
-Can't find something? Open an issue on the github
+
+Can't find something? Open an issue with the `wiki` label.
 
 
 ## Version
