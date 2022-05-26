@@ -8,3 +8,5 @@ NOELLE provides the Program Dependence Graph (PDG) representation of a program. 
 ### SCCDAG
 Advanced code transformations like parallelization techniques can be implemented as different strategies to
 schedule instances of the nodes that compose the SCCDAG of a loop. For instance, HELIX distributes instances of a given SCCDAG node around the cores. DSWP instead distributes nodes of an SCCDAG between cores while keeping all instances of a given node within the same core. Hence, an important abstraction is the SCCDAG, which NOELLE provides. Building this abstraction upon NOELLE’s dependence graph enabled the SCCDAG of a given loop to be a complete description of loop dependencies, including those with the rest of the program, and users can now change the granularity of the graph from SCC to instructions if needed.
+
+### Under Construction
